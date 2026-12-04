@@ -1,5 +1,5 @@
 ---
-source_hash: 70c4ce8344
+source_hash: e8b7c551a7
 source_commit: 7a18e7c
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
@@ -22,7 +22,7 @@ Cette fonction est disponible pour :
 - l'application GlucoRx Vixxa (Inde)
 - les applications Ottai Sens et Tag
 - l'application Pasta
-- les applications CareSens et iCan (Sinocare)
+- les applications CareSens, iCan et autres applications Sinocare
 - l'application Vitatok
 - l'application Glucotech
 - l'application SiSensing Eco (Chine)
@@ -70,4 +70,4 @@ Si aucune donnée n'apparaît et qu'aucun message d'erreur ne s'affiche, vous de
 
 <br>
 
-[*Dernière modification le 22/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.20)
+[*Dernière modification le 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)

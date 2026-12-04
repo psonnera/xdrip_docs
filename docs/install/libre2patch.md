@@ -45,7 +45,8 @@ If you use a recent [Diabox](https://sirius.thetaphi.de/diabox/) version, you ca
 
 LinkUpConnect is a vendor server follower; you need a Libre 3 to have CGM data in the app.  
 Data should be available in the vendor follower app.  
-Enable the `Forward to xDrip` flag.
+Enable the `Forward to xDrip` flag.  
+xDrip must be running to receive LinkUpConnect data, and release 2026.11.30 or later is required: older versions drop these readings.
 
 <img src="./images/LinkUpConnect.png" style="zoom:75%;" />
 
@@ -57,4 +58,4 @@ This data source is subject to 25 minutes of default smoothing. The smoothing pe
 
 <br>
 
-[*Last modified 7/12/2024*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2024.11.26)
+[*Last modified 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)

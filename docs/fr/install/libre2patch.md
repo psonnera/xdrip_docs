@@ -1,5 +1,5 @@
 ---
-source_hash: 711cdaceb9
+source_hash: 977082955b
 source_commit: 7a18e7c
 ---
 **Il s'agit d'une source de données générique pour différentes applications, pas seulement pour l'application du fabricant patchée.**
@@ -49,7 +49,8 @@ Si vous utilisez une version récente de [Diabox](https://sirius.thetaphi.de/dia
 
 LinkUpConnect est un abonné au serveur du fabricant ; il vous faut un Libre 3 pour avoir des données CGM dans l'application.  
 Les données doivent être disponibles dans l'application d'abonné du fabricant.  
-Activez l'option `Forward to xDrip`.
+Activez l'option `Forward to xDrip`.  
+xDrip doit être en cours d'exécution pour recevoir les données de LinkUpConnect, et la version 2026.11.30 ou ultérieure est nécessaire : les versions précédentes ignorent ces mesures.
 
 <img src="./images/LinkUpConnect.png" style="zoom:75%;" />
 
@@ -61,4 +62,4 @@ Cette source de données est soumise par défaut à un lissage de 25 minutes. La
 
 <br>
 
-[*Dernière modification le 7/12/2024*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2024.11.26)
+[*Dernière modification le 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)

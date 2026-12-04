@@ -18,7 +18,7 @@ This feature is available for:
 - GlucoRx Vixxa (India) app
 - Ottai Sens and Tag apps
 - Pasta app
-- CareSens and iCan (Sinocare) apps
+- CareSens, iCan and other Sinocare apps
 - Vitatok app
 - Glucotech app
 - SiSensing Eco (China) app
@@ -66,4 +66,4 @@ If no data is visible and no error message pops up you might need to [Start sens
 
 <br>
 
-[*Last modified 22/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.20)
+[*Last modified 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)
