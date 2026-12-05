@@ -1,6 +1,6 @@
 ---
-source_hash: e8b7c551a7
-source_commit: 7a18e7c
+source_hash: 7b1487be80
+source_commit: 529b508
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Paramètres  
@@ -25,8 +25,10 @@ Cette fonction est disponible pour :
 - les applications CareSens, iCan et autres applications Sinocare
 - l'application Vitatok
 - l'application Glucotech
-- l'application SiSensing Eco (Chine)
+- les applications SiSensing Eco (Chine) et SiSensing Companion
 - l'application Diabeloop DBLG2
+
+L'application compagnon n'a pas besoin d'utiliser la même unité de glycémie que xDrip (depuis le [5 déc. 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)) : xDrip reconnaît l'unité dans le texte de la notification (mmol/L ou mg/dL) ou dans le nom de l'application, sinon d'après la valeur elle-même : une valeur décimale inférieure à 29 est lue en mmol/L, un nombre entier supérieur à 29 en mg/dL.
 
 Pour les applications Omnipod 5 et MiniMed Mobile (EU), xDrip lit aussi l'insuline active (IoB) dans la notification de l'application compagnon lorsqu'elle est disponible. Pour MiniMed Mobile (EU), cela fonctionne quelle que soit la langue de l'application.
 
@@ -70,4 +72,4 @@ Si aucune donnée n'apparaît et qu'aucun message d'erreur ne s'affiche, vous de
 
 <br>
 
-[*Dernière modification le 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)
+[*Dernière modification le 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

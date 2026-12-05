@@ -1,6 +1,6 @@
 ---
-source_hash: 87f439d0b6
-source_commit: 7a18e7c
+source_hash: 6b65dbfc72
+source_commit: 0cdc928
 ---
 D'autres options sont disponibles dans ce menu.  
 Si elles sont cachées ici, c'est sans doute parce que vous n'aurez pas besoin de les modifier tous les jours, ou que vous devriez les laisser telles quelles sauf indication contraire.
@@ -17,7 +17,7 @@ Si elles sont cachées ici, c'est sans doute parce que vous n'aurez pas besoin d
 Depuis l'abandon de la prise en charge d'Android 7 ([12 juil. 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.07.12)), ce n'est plus une option que vous pouvez désactiver.
 :::
 
-Sous Android 8.0 et plus (version minimale prise en charge), xDrip exécute toujours son collecteur en tant que service au premier plan pour éviter qu'Android ne le mette en veille. Un graphique de notification persistante est donc toujours affiché, visible sur l'écran de verrouillage.
+Sous Android 8.0 et plus (version minimale prise en charge), xDrip exécute toujours son collecteur en tant que service au premier plan pour éviter qu'Android ne le mette en veille. Un graphique de notification persistante est donc toujours affiché, visible sur l'écran de verrouillage. Depuis le [5 déc. 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05), son en-tête indique aussi l'heure de la dernière lecture.
 
 Si vous préférez ne pas afficher le graphique, l'option `Notification persistante compacte` du même menu n'affiche que la glycémie actuelle.
 
@@ -152,4 +152,4 @@ L'option ci-dessous est toujours grisée dans l'application : elle ne peut pas �
 
 <br>
 
-[*Dernière modification le 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Dernière modification le 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

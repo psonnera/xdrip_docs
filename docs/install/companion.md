@@ -21,8 +21,10 @@ This feature is available for:
 - CareSens, iCan and other Sinocare apps
 - Vitatok app
 - Glucotech app
-- SiSensing Eco (China) app
+- SiSensing Eco (China) and SiSensing Companion apps
 - Diabeloop DBLG2 app
+
+The companion app does not need to use the same glucose unit as xDrip (since [5th Dec 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)): xDrip recognizes the unit from the notification text (mmol/L or mg/dL) or the app name, otherwise from the value itself: a decimal value below 29 is read as mmol/L, a whole number above 29 as mg/dL.
 
 For the Omnipod 5 and MiniMed Mobile (EU) apps, xDrip also reads Insulin on Board (IoB) from the companion app notification when available. For MiniMed Mobile (EU) this works whatever the app language.
 
@@ -66,4 +68,4 @@ If no data is visible and no error message pops up you might need to [Start sens
 
 <br>
 
-[*Last modified 4/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30)
+[*Last modified 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

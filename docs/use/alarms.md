@@ -576,6 +576,15 @@ You will be proposed a default snooze period. Scroll up and down to change it.
 </div>
 :::
 
+The last value, `Until you re-enable`, disables the alerts indefinitely. Since [5th Dec 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05) xDrip asks you to confirm it:
+
+::: xdripitem Not recommended
+These alerts will remain disabled until you manually re-enable them.  
+Are you sure?
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<span style="background-color: white; color: black;">&ensp;NO&ensp;</span>&emsp;<span style="background-color: white; color: black;">&ensp;YES&ensp;</span>
+:::
+
 If an alert triggers you will see the notification in your phone drop down panel, and possibly hear the sound.
 
 You can snooze the alert by swiping the notification, you can customize it further by tapping it.
@@ -650,4 +659,4 @@ You can also completely turn off [notification channels](#notification-channels)
 
 
 
-[*Last modified 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Last modified 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

@@ -1,6 +1,6 @@
 ---
-source_hash: 2ef67c25aa
-source_commit: 8f65827
+source_hash: 54ef40286f
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Impostazioni  
@@ -580,6 +580,15 @@ Ti verrà proposto un periodo di sospensione predefinito. Scorri su e giù per c
 </div>
 :::
 
+L'ultimo valore, `Fino alla riattivazione`, disattiva gli avvisi a tempo indeterminato. Dal [5 dicembre 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05) xDrip ti chiede di confermare (il messaggio non è ancora tradotto nell'app):
+
+::: xdripitem Not recommended
+These alerts will remain disabled until you manually re-enable them.  
+Are you sure?
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<span style="background-color: white; color: black;">&ensp;NO&ensp;</span>&emsp;<span style="background-color: white; color: black;">&ensp;SÌ&ensp;</span>
+:::
+
 Quando scatta un avviso, vedrai la notifica nel pannello a discesa del telefono ed eventualmente sentirai il suono.
 
 Puoi sospendere l'avviso scorrendo la notifica; toccandola puoi personalizzarla ulteriormente.
@@ -654,4 +663,4 @@ Puoi anche disattivare completamente i [canali di notifica](#notification-channe
 
 
 
-[*Ultima modifica 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Ultima modifica 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

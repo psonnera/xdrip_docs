@@ -7,6 +7,7 @@ Important changes with links to features.
 
 | Release date and link                                        | Notes, Added Feature, etc.                                   |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [ 5th Dec 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05) | Companion app glucose unit detected automatically (no longer needs to match xDrip), new SiSensing [companion](./install/companion) app, confirmation before [disabling alerts](./use/alarms#snooze-alert) indefinitely, time of last reading in the persistent notification, sync and calibration fixes |
 | [30th Nov 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.30) | New Sinocare [companion](./install/companion) app supported, readings forwarded by [LinkUpConnect](./install/libre2patch#linkupconnect) (and other apps broadcasting LibreLink data without naming xDrip) no longer dropped |
 | [25th Nov 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.25) | Settings screen rebuilt on androidx (same settings), Dexcom Share now verifies TLS certificates and no longer logs credentials, update page shows version dates as YYYY-MM-DD |
 | [21st Nov 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21) | **New [Li3](./install/li3) data source** (direct NFC + Bluetooth collection), confirmation asked before importing settings from a settings wizard QR code, sync key and Tidepool token no longer written to logs |

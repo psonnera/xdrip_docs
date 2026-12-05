@@ -1,6 +1,6 @@
 ---
-source_hash: 2ef67c25aa
-source_commit: 8f65827
+source_hash: 54ef40286f
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Paramètres  
@@ -580,6 +580,15 @@ Une durée de mise en veille par défaut vous est proposée. Faites défiler ver
 </div>
 :::
 
+La dernière valeur, `Jusqu'à ce que vous réactivez`, désactive les alertes indéfiniment. Depuis le [5 déc. 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05), xDrip vous demande de confirmer (ce message n'est pas encore traduit dans l'application) :
+
+::: xdripitem Not recommended
+These alerts will remain disabled until you manually re-enable them.  
+Are you sure?
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<span style="background-color: white; color: black;">&ensp;NON&ensp;</span>&emsp;<span style="background-color: white; color: black;">&ensp;OUI&ensp;</span>
+:::
+
 Lorsqu'une alerte se déclenche, vous voyez la notification dans le volet déroulant de votre téléphone, et vous entendez éventuellement le son.
 
 Vous pouvez mettre l'alerte en veille en balayant la notification, ou la personnaliser davantage en appuyant dessus.
@@ -654,4 +663,4 @@ Vous pouvez aussi désactiver complètement les [canaux de notification](#notifi
 
 
 
-[*Dernière modification le 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Dernière modification le 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

@@ -13,7 +13,7 @@ If they are hidden here it's probably because you won't need to change them ever
 Since Android 7 support was retired ([12th Jul 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.07.12)) this is no longer a toggle you can turn off.
 :::
 
-On Android 8.0 and above (the minimum supported version) xDrip always runs its collector as a foreground service to keep it from being put to sleep by Android. A persistent notification graph is therefore always shown, visible on the lock screen.
+On Android 8.0 and above (the minimum supported version) xDrip always runs its collector as a foreground service to keep it from being put to sleep by Android. A persistent notification graph is therefore always shown, visible on the lock screen. Since [5th Dec 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05) its header also shows the time of the last reading.
 
 If you'd rather not show the graph, the `Compact Persistent Notification` option in the same menu displays only the current glucose value instead.
 
@@ -148,4 +148,4 @@ The option below is always greyed out in the app: it cannot be enabled.
 
 <br>
 
-[*Last modified 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Last modified 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)

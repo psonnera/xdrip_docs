@@ -1,6 +1,6 @@
 ---
-source_hash: 87f439d0b6
-source_commit: 7a18e7c
+source_hash: 6b65dbfc72
+source_commit: 0cdc928
 ---
 In questo menu sono disponibili altre opzioni.  
 Se sono nascoste qui, probabilmente è perché non ti servirà modificarle tutti i giorni, oppure perché dovresti lasciarle come sono salvo indicazioni diverse.
@@ -17,7 +17,7 @@ Se sono nascoste qui, probabilmente è perché non ti servirà modificarle tutti
 Da quando è stato abbandonato il supporto ad Android 7 ([12 luglio 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.07.12)) questa opzione non è più disattivabile.
 :::
 
-Su Android 8.0 e successivi (la versione minima supportata) xDrip esegue sempre il collector come servizio in primo piano, per evitare che Android lo metta in sospensione. Viene quindi sempre mostrata una notifica persistente con il grafico, visibile anche sulla schermata di blocco.
+Su Android 8.0 e successivi (la versione minima supportata) xDrip esegue sempre il collector come servizio in primo piano, per evitare che Android lo metta in sospensione. Viene quindi sempre mostrata una notifica persistente con il grafico, visibile anche sulla schermata di blocco. Dal [5 dicembre 2026](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05) la sua intestazione mostra anche l'ora dell'ultima lettura.
 
 Se preferisci non mostrare il grafico, l'opzione `Notifica Persistente Compatta` nello stesso menu mostra solo il valore attuale della glicemia.
 
@@ -152,4 +152,4 @@ L'opzione qui sotto è sempre disattivata (in grigio) nell'app: non può essere 
 
 <br>
 
-[*Ultima modifica 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Ultima modifica 5/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.05)
