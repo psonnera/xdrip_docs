@@ -106,7 +106,7 @@ Master and followers. Either it is ON for all, or OFF for all.
 &ensp;Use the new xDrip cloud servers. Master and followers must all have this setting set the same.  
 :::
 
-Enabling [Use xDrip Cloud](./sync#use-xdrip-cloud) on all devices is recommended as the more future-proof method.
+Enabling [Use xDrip Cloud](./sync#use-xdrip-cloud) on all devices is recommended as the more future-proof method. It is enabled by default on new installations since release 2026.12.11.
 
 ### Copy the Sync Key from the master
 
@@ -185,4 +185,4 @@ To verify the follower is receiving data, check [System Status](../troubleshoot/
 
 <br>
 
-[*Last modified 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Last modified 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)

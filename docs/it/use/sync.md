@@ -1,6 +1,6 @@
 ---
-source_hash: 8ff0f07a91
-source_commit: 7a18e7c
+source_hash: 0b8113226d
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Impostazioni  
@@ -58,9 +58,17 @@ Dopo che Google ha chiuso a luglio 2024 la [Firebase API](https://firebase.googl
 Master e follower. O è attivo su tutti, o è disattivato su tutti.
 :::
 
-::: xdripitem Usa xDrip Cloud <span class='symbol'><img src="../images/OFF.png" style="zoom:75%;" /></span>
+::: xdripitem Usa xDrip Cloud <span class='symbol'><img src="../images/ON.png" style="zoom:75%;" /></span>
 &ensp;Usa i nuovi server cloud xDrip+. Master e follower devono avere entrambi questa impostazione selezionata.  
 :::
+
+::: xdripitem Use TLS connection <span class='symbol'><img src="../images/OFF.png" style="zoom:75%;" /></span>
+&ensp;Experimental setting to use an alternate TLS encryption mode - still in testing  
+:::
+
+Usa xDrip Cloud è attivo per impostazione predefinita sulle nuove installazioni dalla versione 2026.12.11. I telefoni aggiornati da una versione precedente mantengono l'impostazione che avevano: controllala su ogni telefono del gruppo.
+
+Use TLS connection è sperimentale e si collega a un altro server cloud xDrip tramite una connessione cifrata TLS. Puoi provare ad attivarlo se hai disconnessioni occasionali, per esempio solo in Wi-Fi.
 
 Se xDrip consuma troppa batteria quando usa i dati mobili della SIM, puoi provare ad attivare questa opzione.
 
@@ -166,4 +174,4 @@ Controlla in Stato del sistema che tutto si connetta correttamente.
 
 <br>
 
-[*Ultima modifica 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Ultima modifica 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)

@@ -1,6 +1,6 @@
 ---
-source_hash: 2d97e8913b
-source_commit: 7a18e7c
+source_hash: b95378fe6a
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Paramètres  
@@ -110,7 +110,7 @@ Principal et abonnés. Soit activé pour tous, soit désactivé pour tous.
 &ensp;Utilisez les nouveaux serveurs cloud de xDrip+. Les maîtres et les abonnés doivent tous avoir ce paramètre défini à l'identique.  
 :::
 
-Il est recommandé d'activer [Utiliser xDrip Cloud](./sync#use-xdrip-cloud) sur tous les appareils : c'est la méthode la plus pérenne.
+Il est recommandé d'activer [Utiliser xDrip Cloud](./sync#use-xdrip-cloud) sur tous les appareils : c'est la méthode la plus pérenne. Il est activé par défaut sur les nouvelles installations depuis la version 2026.12.11.
 
 ### Copier la clé de synchronisation depuis le principal {#copy-the-sync-key-from-the-master}
 
@@ -189,4 +189,4 @@ Pour vérifier que l'abonné reçoit bien les données, consultez [État du syst
 
 <br>
 
-[*Dernière modification le 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Dernière modification le 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)

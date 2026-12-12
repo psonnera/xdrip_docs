@@ -54,9 +54,17 @@ After Google shut down the deprecated [Firebase API](https://firebase.google.com
 Master and followers. Either it is ON for all, or OFF for all.
 :::
 
-::: xdripitem Use xDrip Cloud <span class='symbol'><img src="../images/OFF.png" style="zoom:75%;" /></span>
+::: xdripitem Use xDrip Cloud <span class='symbol'><img src="../images/ON.png" style="zoom:75%;" /></span>
 &ensp;Use the new xDrip cloud servers. Master and followers must all have this setting set the same.  
 :::
+
+::: xdripitem Use TLS connection <span class='symbol'><img src="../images/OFF.png" style="zoom:75%;" /></span>
+&ensp;Experimental setting to use an alternate TLS encryption mode - still in testing  
+:::
+
+Use xDrip Cloud is enabled by default on new installations since release 2026.12.11. Phones updated from an earlier release keep the setting they had: check it on every phone of the group.
+
+Use TLS connection is experimental and connects to a different xDrip cloud server through an encrypted TLS connection. You can try enabling it if you have occasional disconnects, for example disconnects only on Wi-Fi.
 
 If xDrip uses too much battery when on SIM data you can try to enable this.
 
@@ -162,4 +170,4 @@ Look in system status to check everything is connecting correctly.
 
 <br>
 
-[*Last modified 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Last modified 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)

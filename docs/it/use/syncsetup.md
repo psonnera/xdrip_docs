@@ -1,6 +1,6 @@
 ---
-source_hash: 2d97e8913b
-source_commit: 7a18e7c
+source_hash: b95378fe6a
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Impostazioni  
@@ -110,7 +110,7 @@ Master e follower. O è attivo su tutti, o è disattivato su tutti.
 &ensp;Usa i nuovi server cloud xDrip+. Master e follower devono avere entrambi questa impostazione selezionata.  
 :::
 
-Si consiglia di attivare [Usa xDrip Cloud](./sync#use-xdrip-cloud) su tutti i dispositivi, perché è il metodo più a prova di futuro.
+Si consiglia di attivare [Usa xDrip Cloud](./sync#use-xdrip-cloud) su tutti i dispositivi, perché è il metodo più a prova di futuro. È attivo per impostazione predefinita sulle nuove installazioni dalla versione 2026.12.11.
 
 ### Copia la chiave di sincronizzazione dal master {#copy-the-sync-key-from-the-master}
 
@@ -189,4 +189,4 @@ Per verificare che il follower riceva i dati, controlla lo [Stato del sistema](.
 
 <br>
 
-[*Ultima modifica 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Ultima modifica 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)
