@@ -1,6 +1,6 @@
 ---
-source_hash: 68f7c3719c
-source_commit: 7a18e7c
+source_hash: 6c15797b6c
+source_commit: 0cdc928
 ---
 xDrip offre un moyen simple de copier les paramètres d'un téléphone à un autre.
 

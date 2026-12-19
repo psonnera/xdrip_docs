@@ -1,6 +1,6 @@
 ---
-source_hash: 6617aa448f
-source_commit: 7a18e7c
+source_hash: 2cb03a6ac1
+source_commit: 0cdc928
 ---
 Trovi la documentazione di riferimento [qui](https://github.com/NightscoutFoundation/xDrip/blob/master/Documentation/WatchGuide.md).
 

@@ -1,6 +1,6 @@
 ---
-source_hash: 0b8113226d
-source_commit: 0cdc928
+source_hash: 319d18ecd8
+source_commit: bd5d69b
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Paramètres  
@@ -68,7 +68,7 @@ Maître et abonnés. Soit activé pour tous, soit désactivé pour tous.
 
 Utiliser xDrip Cloud est activé par défaut sur les nouvelles installations depuis la version 2026.12.11. Les téléphones mis à jour depuis une version antérieure conservent le réglage qu'ils avaient : vérifiez-le sur chaque téléphone du groupe.
 
-Use TLS connection est expérimental et se connecte à un autre serveur cloud xDrip via une connexion chiffrée TLS. Vous pouvez essayer de l'activer en cas de déconnexions occasionnelles, par exemple uniquement en Wi-Fi.
+Use TLS connection est expérimental et se connecte à un autre serveur cloud xDrip via une connexion chiffrée TLS (un WebSocket sécurisé depuis la version 2026.12.18). Vous pouvez essayer de l'activer en cas de déconnexions occasionnelles, par exemple uniquement en Wi-Fi.
 
 Si xDrip consomme trop de batterie en données mobiles, vous pouvez essayer d'activer cette option.
 
@@ -174,4 +174,4 @@ Consultez l'état du système pour vérifier que tout se connecte correctement.
 
 <br>
 
-[*Dernière modification le 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)
+[*Dernière modification le 19/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.18)

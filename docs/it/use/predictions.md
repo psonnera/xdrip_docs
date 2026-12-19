@@ -1,6 +1,6 @@
 ---
-source_hash: 74f3d09e63
-source_commit: 7a18e7c
+source_hash: 3768757a77
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Impostazioni  

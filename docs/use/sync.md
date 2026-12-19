@@ -64,7 +64,7 @@ Master and followers. Either it is ON for all, or OFF for all.
 
 Use xDrip Cloud is enabled by default on new installations since release 2026.12.11. Phones updated from an earlier release keep the setting they had: check it on every phone of the group.
 
-Use TLS connection is experimental and connects to a different xDrip cloud server through an encrypted TLS connection. You can try enabling it if you have occasional disconnects, for example disconnects only on Wi-Fi.
+Use TLS connection is experimental and connects to a different xDrip cloud server through an encrypted TLS connection (a secure WebSocket since release 2026.12.18). You can try enabling it if you have occasional disconnects, for example disconnects only on Wi-Fi.
 
 If xDrip uses too much battery when on SIM data you can try to enable this.
 
@@ -170,4 +170,4 @@ Look in system status to check everything is connecting correctly.
 
 <br>
 
-[*Last modified 12/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.11)
+[*Last modified 19/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.18)

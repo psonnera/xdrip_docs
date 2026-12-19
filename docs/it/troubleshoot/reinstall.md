@@ -1,6 +1,6 @@
 ---
-source_hash: 59290c3e55
-source_commit: 7a18e7c
+source_hash: 0c421a4e1a
+source_commit: 0cdc928
 ---
 ## Disinstallare xDrip {#uninstall-xdrip}
 

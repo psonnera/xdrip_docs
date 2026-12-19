@@ -1,6 +1,6 @@
 ---
-source_hash: 256676a54d
-source_commit: 7a18e7c
+source_hash: dcb877fc59
+source_commit: 0cdc928
 ---
 Ce menu n'apparaît que si une [source de données matérielle Libre](../install/datasource#libre) est sélectionnée.
 

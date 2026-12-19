@@ -1,6 +1,6 @@
 ---
-source_hash: ec23b1baed
-source_commit: ea9ce3a
+source_hash: 72f8b5deda
+source_commit: 0cdc928
 ---
 Démarrer un capteur dans xDrip a des fonctions très différentes selon le capteur.
 

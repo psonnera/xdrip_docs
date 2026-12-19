@@ -1,6 +1,6 @@
 ---
-source_hash: 874eaebd13
-source_commit: 7a18e7c
+source_hash: 3427ed1898
+source_commit: 0cdc928
 ---
 Puoi aggiornare xDrip installando un'altra versione sopra quella attuale senza disinstallarla, nello stesso modo in cui l'hai [installato](../install/download) la prima volta.
 

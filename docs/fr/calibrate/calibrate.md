@@ -1,6 +1,6 @@
 ---
-source_hash: b31e419e7a
-source_commit: 7a18e7c
+source_hash: 6b3066cf24
+source_commit: 0cdc928
 ---
 ::: warning Étalonnage
 Ne faites jamais aveuglément confiance à un capteur de glucose : vérifiez régulièrement les valeurs par une glycémie capillaire.  

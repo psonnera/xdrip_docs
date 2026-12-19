@@ -1,6 +1,6 @@
 ---
-source_hash: 12ee29c8aa
-source_commit: 7a18e7c
+source_hash: 6831da9f4d
+source_commit: 0cdc928
 ---
 NightLite est un service d'abonné léger, compatible Nightscout. C'est une alternative plus simple à votre propre site Nightscout lorsque vous avez seulement besoin de partager votre glycémie avec des abonnés.
 

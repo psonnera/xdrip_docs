@@ -1,6 +1,6 @@
 ---
-source_hash: 498f98f131
-source_commit: 7a18e7c
+source_hash: ee4f665965
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;<img src="https://raw.githubusercontent.com/NightscoutFoundation/xDrip/master/app/src/main/res/drawable-xhdpi/ic_watch_grey600_48dp.png" style="width:5%;" />&ensp;Options montre intelligente  

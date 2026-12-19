@@ -1,6 +1,6 @@
 ---
-source_hash: ec23b1baed
-source_commit: ea9ce3a
+source_hash: 72f8b5deda
+source_commit: 0cdc928
 ---
 Avviare un sensore in xDrip ha funzioni molto diverse a seconda del sensore.
 

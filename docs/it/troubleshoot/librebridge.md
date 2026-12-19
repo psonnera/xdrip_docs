@@ -1,6 +1,6 @@
 ---
-source_hash: 51a5c41463
-source_commit: 7a18e7c
+source_hash: 2ef516100a
+source_commit: 194eae8
 ---
 Sul mercato esistono molti bridge commerciali per Libre; in ordine di uscita trovi Blucon, MiaoMiao e Droplet, per citare solo i più noti. Si basano tutti sul concetto LimiTTer e sull'implementazione blueReader: un chip di lettura NFC CR95LF e un microcontrollore BLE Nordic Semiconductor. Il primo legge il sensore e il secondo invia i dati via Bluetooth al telefono (o all'orologio Wear) ogni 5 minuti.
 

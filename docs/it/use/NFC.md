@@ -1,6 +1,6 @@
 ---
-source_hash: 256676a54d
-source_commit: 7a18e7c
+source_hash: dcb877fc59
+source_commit: 0cdc928
 ---
 Questo menu compare solo se è selezionata una [sorgente dati hardware Libre](../install/datasource#libre).
 

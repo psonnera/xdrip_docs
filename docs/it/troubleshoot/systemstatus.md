@@ -1,6 +1,6 @@
 ---
-source_hash: 972ebaa79c
-source_commit: 7a18e7c
+source_hash: dfb4077b7e
+source_commit: 0cdc928
 ---
 ::: xdrip <img src="../images/hamburger_menu.png" style="zoom:75%;" />
 &ensp;Stato del sistema

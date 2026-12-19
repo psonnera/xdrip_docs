@@ -1,4 +1,4 @@
-# xDrip 2026.12.11	en	fr	it
+# xDrip 2026.12.18	en	fr	it
 Dose	Dose	Dose	Dose
 DoubleDown	Double Down	Baisse rapide	veloce caduta
 DoubleUp	Double Up	Hausse rapide	crescente veloce
@@ -305,7 +305,7 @@ compatible_broadcast	Compatible Broadcast	Diffusion Compatible	Broadcast compati
 completed	completed	terminé	completato
 configure_missed_readings	Missed readings	Configurer les lectures manqués	Letture mancate
 confirm_delete	Confirm Delete	Confirmer la Suppression	Conferma cancellazione
-confirm_indefinite_snooze_message	These alerts will remain disabled until you manually re-enable them.  Are you sure?		
+confirm_indefinite_snooze_message	These alerts will remain disabled until you manually re-enable them.  Are you sure?	Ces alertes resteront désactivées jusqu'à ce que vous les réactiviez manuellement.  Êtes-vous sûr(e) ?	Questi avvisi rimarranno disabilitati fino a quando non li riattiverai manualmente.  Sei sicuro?
 confirm_remote_snooze	Confirm Remote Snooze	Confirmer la mise en veille distante	Conferma sospensione allarme a distanza
 confirm_remote_snoozes	Pop up a dialog to confirm sending each remote snooze	Ouvrir une boîte de dialogue pour confirmer l'envoi de chaque veille distante	Messaggio di conferma a l'invio di ogni sospensione allarme a distanza
 confirm_sensing_snooze	Confirm sending snooze	Confirmer l'envoi de mise en veille	Conferma invio sospensione allarme
@@ -957,7 +957,7 @@ not_connected	Not Connected	Non connecté	Non Connesso
 not_connected_to_wifi	Not connected to WiFi	Non connecté au WiFi	Non connesso al WiFi
 not_for_medical_use	Not for medical use - research tool only	Non destiné à l'usage médical - outil de recherche uniquement	Non per uso medico - solo strumento di ricerca
 not_getting_readings	Not getting any readings.	Pas de lectures reçues.	Nessuna lettura ricevuta.
-not_recommended	Not recommended		
+not_recommended	Not recommended	Déconseillé	Sconsigliato
 not_so_quickly_wait_30_seconds	Not so quickly, wait 30 seconds	Pas si vite, attendez 30 secondes	Non così rapidamente, aspetta 30 secondi
 not_so_quickly_wait_60_seconds	Not so quickly, wait 60 seconds	Pas si vite, attendez 60 secondes	Non così rapidamente, aspetta 60 secondi tra due misure
 not_today	Not today	Pas aujourd'hui	Non oggi

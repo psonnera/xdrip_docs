@@ -1,6 +1,6 @@
 ---
-source_hash: 570460c7ab
-source_commit: 7a18e7c
+source_hash: e37e95da50
+source_commit: 0cdc928
 ---
 # Importer une sélection de paramètres Bluetooth pour Libre 2 Direct sur les téléphones SAMSUNG {#importing-selected-bluetooth-settings-for-libre-2-direct-for-samsung-phones}
 

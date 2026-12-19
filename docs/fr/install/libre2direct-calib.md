@@ -1,6 +1,6 @@
 ---
-source_hash: 4954c7be6b
-source_commit: 7a18e7c
+source_hash: e90626adbf
+source_commit: 0cdc928
 ---
 # Importer les paramètres du Libre 2 direct AVEC étalonnage {#importing-settings-for-libre-2-direct-with-calibration}
 

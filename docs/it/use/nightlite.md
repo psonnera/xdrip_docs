@@ -1,6 +1,6 @@
 ---
-source_hash: 12ee29c8aa
-source_commit: 7a18e7c
+source_hash: 6831da9f4d
+source_commit: 0cdc928
 ---
 NightLite è un servizio follower leggero e compatibile con Nightscout. È un'alternativa più semplice alla gestione di un tuo sito Nightscout quando ti serve solo condividere la glicemia con i follower.
 

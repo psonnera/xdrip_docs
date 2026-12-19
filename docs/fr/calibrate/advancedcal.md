@@ -1,6 +1,6 @@
 ---
-source_hash: d8b53e5b65
-source_commit: 7a18e7c
+source_hash: 693a31004c
+source_commit: 0cdc928
 ---
 Ce menu propose des paramètres et des mécanismes importants pour l'étalonnage.
 

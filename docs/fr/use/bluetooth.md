@@ -1,6 +1,6 @@
 ---
-source_hash: c7d2a497a5
-source_commit: 7a18e7c
+source_hash: f085133573
+source_commit: 0cdc928
 ---
 La multitude de fabricants de téléphones Android et les particularités des capteurs et transmetteurs font de la fiabilité de la connexion Bluetooth une difficulté majeure pour xDrip. Ce menu contient de nombreux réglages avancés qui ne peuvent pas être standardisés pour tous les systèmes.
 

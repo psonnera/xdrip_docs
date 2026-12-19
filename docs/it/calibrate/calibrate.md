@@ -1,6 +1,6 @@
 ---
-source_hash: b31e419e7a
-source_commit: 7a18e7c
+source_hash: 6b3066cf24
+source_commit: 0cdc928
 ---
 ::: warning Calibrazione
 Non fidarti mai ciecamente di un sensore di glicemia: verifica regolarmente le letture con una glicemia capillare.  
