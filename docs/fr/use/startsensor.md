@@ -1,5 +1,5 @@
 ---
-source_hash: 72f8b5deda
+source_hash: bf26b93b29
 source_commit: 0cdc928
 ---
 Démarrer un capteur dans xDrip a des fonctions très différentes selon le capteur.
@@ -57,7 +57,7 @@ Faites glisser l'aiguille bleue des minutes sur la bonne valeur et appuyez sur `
 Le capteur nouvellement démarré poursuivra son préchauffage s'il a été démarré il y a moins d'une heure.
 
 ::: warning Attention
-**Même si xDrip essaie de lire un capteur pendant sa phase de préchauffage, les valeurs peuvent être peu fiables, voire incohérentes, et ne doivent pas être utilisées.**
+**Pendant la première heure du capteur (préchauffage), les valeurs peuvent être peu fiables, voire incohérentes, et ne doivent pas être utilisées.** Lorsque le capteur est lu par NFC ou via un transmetteur Bluetooth, xDrip n'enregistre pas les valeurs de cette première heure : elles commencent une fois le préchauffage terminé.
 :::
 
 <img src="../install/images/LibreWarmup.png" style="zoom:70%;" />
@@ -149,4 +149,4 @@ xDrip devrait récupérer les valeurs à la prochaine mesure.
 
 <br>
 
-[*Dernière modification le 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Dernière modification le 26/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.22)

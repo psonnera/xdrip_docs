@@ -1,5 +1,5 @@
 ---
-source_hash: 72f8b5deda
+source_hash: bf26b93b29
 source_commit: 0cdc928
 ---
 Avviare un sensore in xDrip ha funzioni molto diverse a seconda del sensore.
@@ -57,7 +57,7 @@ Trascina l'indicatore blu dei minuti sul valore corretto e tocca `OK`.
 Il sensore appena avviato continuerà il riscaldamento se è stato avviato da meno di un'ora.
 
 ::: warning Attenzione
-**Anche se xDrip proverà a leggere un sensore durante la fase di riscaldamento, i valori possono essere da inaffidabili a incoerenti e non vanno usati.**
+**Durante la prima ora del sensore (riscaldamento), i valori possono essere da inaffidabili a incoerenti e non vanno usati.** Quando il sensore viene letto tramite NFC o tramite un bridge Bluetooth, xDrip non salva le letture di questa prima ora: iniziano una volta terminato il riscaldamento.
 :::
 
 <img src="../install/images/LibreWarmup.png" style="zoom:70%;" />
@@ -149,4 +149,4 @@ xDrip dovrebbe ricevere le letture con la misurazione successiva.
 
 <br>
 
-[*Ultima modifica 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Ultima modifica 26/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.22)

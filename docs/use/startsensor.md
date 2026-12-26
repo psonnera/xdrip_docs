@@ -53,7 +53,7 @@ Drag the minutes blue pointer to the correct time and tap `OK`.
 The newly started sensor will continue its warm-up if started less than one hour ago.
 
 ::: warning
-**Even if xDrip will attempt to read a sensor during its warm-up phase, values can range from unreliable to inconsistent and should not be used.**
+**During the sensor's first hour (warm-up), values can range from unreliable to inconsistent and should not be used.** When the sensor is read by NFC or through a Bluetooth bridge, xDrip does not store the readings of that first hour: they start once the warm-up is over.
 :::
 
 <img src="../install/images/LibreWarmup.png" style="zoom:70%;" />
@@ -145,4 +145,4 @@ xDrip should pick up readings with the next measurement.
 
 <br>
 
-[*Last modified 23/11/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.11.21)
+[*Last modified 26/12/2026*](https://github.com/NightscoutFoundation/xDrip/releases/tag/2026.12.22)
